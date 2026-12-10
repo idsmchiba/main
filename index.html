@@ -113,6 +113,11 @@
   }
   a.room:hover .go { border-bottom-width: 2px; padding-bottom: 3px; }
   .room.soon .go { border-bottom-style: dotted; color: var(--muted); }
+  .room a.go { text-decoration: none; }
+  .room a.go:hover { border-bottom-width: 2px; padding-bottom: 3px; }
+  .room .sns { list-style: none; margin: 20px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 24px; font-family: var(--latin); font-size: 13px; letter-spacing: 0.08em; }
+  .room .sns a { color: var(--muted); text-decoration: none; padding-bottom: 2px; border-bottom: 1px solid transparent; }
+  .room .sns a:hover { color: var(--ink); border-bottom-color: currentColor; }
   .room + .room { border-top: 1px solid var(--rule); }
 
   .related {
@@ -185,12 +190,17 @@
 <main>
   <div class="wrap">
     <nav class="rooms" aria-label="運営施設">
-      <a class="room" href="https://koma-house.com/" target="_blank" rel="noopener">
+      <div class="room">
         <h2>KOMA HOUSE</h2>
         <p class="place">千葉県木更津市</p>
         <p class="desc">古民家を改修した、一棟貸しの宿。プライベートサウナとともに、家族や仲間とゆっくり過ごせます。</p>
-        <span class="go">koma-house.com</span>
-      </a>
+        <a class="go" href="https://koma-house.com/" target="_blank" rel="noopener">koma-house.com</a>
+        <ul class="sns" aria-label="KOMA HOUSE SNS">
+          <li><a href="https://www.instagram.com/komahouse_/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.youtube.com/@koma-house" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://note.com/idsm_chiba" target="_blank" rel="noopener">note</a></li>
+        </ul>
+      </div>
       <div class="room soon">
         <h2>TOKIWAGI</h2>
         <p class="place">千葉県千葉市</p>
