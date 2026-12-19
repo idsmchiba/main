@@ -92,6 +92,8 @@
     letter-spacing: 0.14em;
     line-height: 1.2;
   }
+  .room h2.brand-logo { line-height: 0; }
+  .room h2.brand-logo img { display: block; width: clamp(220px, 34vw, 300px); height: auto; }
   .room .place {
     margin-top: 14px;
     font-size: 14px;
@@ -191,7 +193,7 @@
   <div class="wrap">
     <nav class="rooms" aria-label="運営施設">
       <div class="room">
-        <h2>KOMA HOUSE</h2>
+        <h2 class="brand-logo"><img src="koma-house-logo.png" alt="KOMA HOUSE" width="1200" height="261"></h2>
         <p class="place">千葉県木更津市</p>
         <p class="desc">古民家を改修した、一棟貸しの宿。プライベートサウナとともに、大切なご家族や仲間、ペットとゆっくり過ごせます。</p>
         <a class="go" href="https://koma-house.com/" target="_blank" rel="noopener">koma-house.com</a>
